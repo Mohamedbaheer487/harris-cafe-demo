@@ -1,0 +1,3 @@
+:root{--bg:#fff7ea;--side:#120d0a;--card:#fffdf8;--card2:#fbe9cf;--line:rgba(74,36,14,.13);--tx:#3a1c0b;--tx2:#5f3c25;--mut:#8b6a52;--acc:#c93a16;--acc2:#c93a16;--accTx:#fff;--in:#fffdf8;--scheme:light}
+.side{--tx:#fff;--tx2:rgba(255,255,255,.82);--mut:rgba(255,255,255,.6);--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.07);--card2:rgba(255,255,255,.12);color:#fff}.side .logo small{color:rgba(255,255,255,.7)}.side #nav a.on i{color:#fff}.side .side-f>*:hover{color:#fff;border-color:#fff}
+html[lang=en] .side .logo b{font-family:'Chango',sans-serif;font-weight:400}html[lang=ar] .side .logo b{font-family:'Lalezar',sans-serif}
